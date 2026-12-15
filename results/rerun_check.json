@@ -1,0 +1,9 @@
+{
+  "run_1_runtime_s": 1161.7,
+  "run_2_runtime_s": 1060.3,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "B_outputs_identical": "27/27",
+  "B_action_sequences_identical": "27/27",
+  "A_outputs_identical": "108/108",
+  "note": "Second run: full notebook re-executed in a fresh Colab session; outputs compared field by field."
+}

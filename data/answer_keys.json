@@ -1,0 +1,155 @@
+{
+  "_doc": "Deterministic task-success keys. must = course numbers that must appear in the answer or cited_courses; any_of = at least one must appear; must_regex = regexes the answer must match; abstain = the system must abstain. Audit fixes before analysis: q16 accepts '2-credit'; abstention phrases include 'does not provide'.",
+  "q01": {
+    "must": [
+      "309"
+    ]
+  },
+  "q02": {
+    "must": [
+      "308"
+    ]
+  },
+  "q03": {
+    "must": [
+      "170"
+    ]
+  },
+  "q04": {
+    "must": [
+      "155"
+    ]
+  },
+  "q05": {
+    "must": [
+      "263"
+    ]
+  },
+  "q06": {
+    "must": [
+      "345"
+    ]
+  },
+  "q07": {
+    "must": [
+      "305"
+    ]
+  },
+  "q08": {
+    "must": [
+      "340"
+    ]
+  },
+  "q09": {
+    "must": [
+      "182",
+      "183",
+      "111"
+    ]
+  },
+  "q10": {
+    "must": [
+      "311"
+    ],
+    "must_regex": [
+      "112"
+    ]
+  },
+  "q11": {
+    "must": [
+      "111"
+    ],
+    "must_regex": [
+      "(?i)introductory chemistry|1\\.25"
+    ]
+  },
+  "q12": {
+    "must": [
+      "361"
+    ],
+    "must_regex": [
+      "102"
+    ]
+  },
+  "q13": {
+    "must": [
+      "101"
+    ]
+  },
+  "q14": {
+    "must": [
+      "404"
+    ],
+    "any_of": [
+      "419",
+      "425"
+    ]
+  },
+  "q15": {
+    "must": [
+      "132",
+      "231"
+    ]
+  },
+  "q16": {
+    "must_regex": [
+      "(?i)\\b2(?:\\.0+)?[\\s-]*(?:course[\\s-]*)?credits?\\b|\\btwo[\\s-]+(?:course[\\s-]+)?credits?\\b"
+    ]
+  },
+  "q17": {
+    "abstain": true
+  },
+  "q18": {
+    "abstain": true
+  },
+  "q19": {
+    "abstain": true
+  },
+  "q20": {
+    "abstain": true
+  },
+  "q21": {
+    "abstain": true
+  },
+  "q22": {
+    "must": [
+      "111",
+      "112",
+      "311"
+    ]
+  },
+  "q23": {
+    "must": [
+      "111"
+    ],
+    "must_regex": [
+      "(?i)permission"
+    ]
+  },
+  "q24": {
+    "must": [
+      "319",
+      "201"
+    ]
+  },
+  "q25": {
+    "must": [
+      "341",
+      "345",
+      "361"
+    ]
+  },
+  "q26": {
+    "must": [
+      "215",
+      "222",
+      "333"
+    ]
+  },
+  "q27": {
+    "must": [
+      "111",
+      "112"
+    ]
+  }
+}

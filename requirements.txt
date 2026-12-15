@@ -1,0 +1,10 @@
+rank-bm25>=0.2.2
+sentence-transformers>=2.7
+google-genai>=1.0
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+transformers>=4.44
+accelerate

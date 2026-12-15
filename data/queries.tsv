@@ -1,0 +1,28 @@
+query_id	stratum	query_text
+q01	paraphrase	Is there a course about how culture shapes the brain and behavior?
+q02	paraphrase	Which class studies bacteria, viruses, and other microorganisms?
+q03	paraphrase	Is there a course on using science to analyze evidence from crime scenes?
+q04	paraphrase	Which course looks at the chemistry of artifacts from archaeological sites?
+q05	paraphrase	I want a class on why people laugh and how satire works across cultures.
+q06	paraphrase	Is there a course about women painters in early modern Italy?
+q07	paraphrase	Which course covers the Roman emperor known for murder and palace intrigue?
+q08	paraphrase	Is there a class about the role of sports in American society?
+q09	exact_code	BIOL 308 prerequisites
+q10	exact_code	CHEM 311 Analytical Chemistry
+q11	exact_code	Chemistry 111L
+q12	exact_code	AHIS 361 Impressionism seminar
+q13	exact_code	ANTH 215 prerequisite
+q14	exact_code	BIOL 497 Honors Thesis requirements
+q15	exact_code	CHEM 309 Physical Chemistry I prerequisites
+q16	exact_code	How many course credits is AMST 956?
+q17	negative	What are the prerequisites for CPSC 352 Artificial Intelligence?
+q18	negative	What is the tuition for a semester studying abroad in Tokyo?
+q19	negative	What happens if my GPA falls below 2.0?
+q20	negative	Can AP Calculus credit waive MATH 131?
+q21	negative	How many courses does the Economics major require?
+q22	multi_hop	What chain of chemistry prerequisites leads to CHEM 312 Instrumental Methods, and are any of them corequisites?
+q23	multi_hop	I earned a C- or better in Biology 182L and 183L but have taken no chemistry. Can I take Microbiology (BIOL 308)?
+q24	multi_hop	What are all the routes into Sensory Biology (BIOL 473)?
+q25	multi_hop	Which 300-level Art History courses list Art History 102 as a prerequisite?
+q26	multi_hop	Which 1.25-credit Biology courses list Biology 182L (C- or better) as their only required course, not counting instructor permission?
+q27	multi_hop	Do the CHEM 211 catalog listings agree on the prerequisite? Report any difference without assuming an error.
