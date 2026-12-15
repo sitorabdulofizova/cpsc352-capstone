@@ -1,4 +1,4 @@
-# CPSC 352 Final Capstone: Verified Course Advising
+Verified Course Advising
 
 **ReAct + CSP Agent (System B) vs. Single-Turn Reflex RAG (System A)** over the Trinity College Bulletin
 (Turnkey Project 1). Sitora Abdulofizova, solo project, Fall 2026.
